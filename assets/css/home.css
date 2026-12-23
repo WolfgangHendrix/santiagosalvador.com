@@ -48,7 +48,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent-gold); o
 
 .directory { padding: 72px 0 40px; border-top: 1px solid var(--border-subtle); }
 .directory .section-title { margin-bottom: 28px; }
-.directory-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 24px; }
+.directory-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 24px; }
 .directory-tile { display: block; color: var(--text-secondary); text-decoration: none; }
 .directory-tile img, .directory-tile em {
   display: block;

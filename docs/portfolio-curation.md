@@ -21,6 +21,7 @@ To restore a piece, remove its `hidden` flag in `assets/data/asset-metadata.json
 - `framed-dancing-figure-drawing-santiago-salvador.png`: Keep Butterfly Dancer as the single gallery version.
 - `flaming-haired-guitarist-cd-design-santiago-salvador.png`: Keep Almost 5:30 as the single finished gallery version.
 - `cyclops-creature-drawing-framed-santiago-salvador.jpg`: Keep the artwork-only colored cyclops image rather than its framed photograph.
+- `anti-eternia-he-man-the-loyal-subjects-custom-figure-santiago-salvador.jpg`: Removed at the artist's request; it may show a bought figure rather than the custom one.
 
 ## Corvette project photos
 

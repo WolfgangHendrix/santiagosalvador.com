@@ -87,7 +87,6 @@ def sync():
         'Art/Paintings_Illustrations/anarchist-gorilla-artwork-santiago-salvador-2.jpg',
         'Art/Paintings_Illustrations/cowboy-kaboom-artwork-santiago-salvador-2.jpg',
         'Art/Paintings_Illustrations/dancing-dragon-artwork-santiago-salvador.jpg',
-        'Art/Custom_Figures_Toys/anti-eternia-he-man-the-loyal-subjects-custom-figure-santiago-salvador.jpg',
         'Art/Custom_Figures_Toys/battle-cat-white-tiger-artwork-santiago-salvador.jpg',
         'Art/Game_Art_Screenshots/award-winning-activision-custom-csqa-design-game-art.jpg',
         'Art/Game_Art_Screenshots/theseus-vs-the-minotaur-1-game-art.jpg',

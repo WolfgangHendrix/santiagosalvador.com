@@ -1143,7 +1143,9 @@
     "title": "Anti Eternia He-Man The Loyal Subjects Custom Figure",
     "originalFilename": "santiago_salvador_AntiEterniaHeManTheLoyalSubjects.jpg",
     "titleSource": "existing-name",
-    "featured": true
+    "featured": false,
+    "hidden": true,
+    "curationReason": "Bought and custom versions are easy to mix up; the photo may show a bought one."
   },
   "Art/Custom_Figures_Toys/battle-cat-white-tiger-artwork-santiago-salvador.jpg": {
     "title": "Battle Cat White Tiger",
@@ -18885,7 +18887,10 @@
     "title": "Clan Drop Game Environment Concept Art",
     "originalFilename": "ClanDropGame.jpg",
     "titleSource": "image-reviewed",
-    "featured": false
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/clan-drop-game-environment-concept-art-marker-version-santiago-salvador.jpg"
+    ]
   },
   "Art/Game_Art_Screenshots/clan-fishing-game-concept-art-santiago-salvador.jpg": {
     "title": "Clan Fishing Game Concept Art",
@@ -19332,5 +19337,970 @@
     "album": "Theseus vs the Minotaur",
     "titleSource": "user-renamed-file",
     "convertedFrom": "theseus-vs-the-minotaur-level-santiago-salvador.wav"
+  },
+  "Art/Game_Art_Screenshots/zombie-fishing-santiago-salvador.jpg": {
+    "title": "Zombie Fishing",
+    "originalFilename": "zombiefishing.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false
+  },
+  "Art/Game_Art_Screenshots/8-bit-fishing-santiago-salvador.jpg": {
+    "title": "8-Bit Fishing",
+    "originalFilename": "8 bit fishing.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false
+  },
+  "Art/Game_Art_Screenshots/samurai-fishing-santiago-salvador.jpg": {
+    "title": "Samurai Fishing",
+    "originalFilename": "IMAG4869_1.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false
+  },
+  "Art/Game_Art_Screenshots/clown-fishing-santiago-salvador.jpg": {
+    "title": "Clown Fishing",
+    "originalFilename": "IMAG4870_1.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false
+  },
+  "Art/Game_Art_Screenshots/ice-fishing-santiago-salvador.jpg": {
+    "title": "Ice Fishing",
+    "originalFilename": "IMG_0744.JPG",
+    "titleSource": "image-reviewed",
+    "featured": false
+  },
+  "Art/Game_Art_Screenshots/paratrooper-drop-santiago-salvador.jpg": {
+    "title": "Paratrooper Drop",
+    "originalFilename": "drop.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false
+  },
+  "Art/Game_Art_Screenshots/rimbot-run-santiago-salvador.jpg": {
+    "title": "Rimbot Run",
+    "originalFilename": "rimbotrun.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false
+  },
+  "Art/Game_Art_Screenshots/rusted-robot-santiago-salvador.jpg": {
+    "title": "Rusted Robot",
+    "originalFilename": "IMG_20150713_174712~2.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/rusted-robot-second-robot-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/rusted-robot-arm-and-leg-parts-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/rusted-robot-joint-parts-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/rusted-robot-leg-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/rusted-robot-second-robot-santiago-salvador.jpg": {
+    "title": "Rusted Robot: Second Robot",
+    "originalFilename": "IMG_20150713_194339.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/rusted-robot-arm-and-leg-parts-santiago-salvador.jpg": {
+    "title": "Rusted Robot: Arm and Leg Parts",
+    "originalFilename": "IMG_20150713_194403.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/rusted-robot-joint-parts-santiago-salvador.jpg": {
+    "title": "Rusted Robot: Joint Parts",
+    "originalFilename": "IMG_20150713_194356.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/rusted-robot-leg-santiago-salvador.jpg": {
+    "title": "Rusted Robot: Leg",
+    "originalFilename": "IMG_20150713_194326.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/the-witching-war-santiago-salvador.jpg": {
+    "title": "The Witching War",
+    "originalFilename": "witch game.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false
+  },
+  "Art/Game_Art_Screenshots/motorcycle-racers-santiago-salvador.jpg": {
+    "title": "Motorcycle Racers",
+    "originalFilename": "gtm3d.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/motorcycle-racers-pencil-stage-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/motorcycle-racers-pencil-stage-santiago-salvador.jpg": {
+    "title": "Motorcycle Racers: Pencil Stage",
+    "originalFilename": "gtm game.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/dragon-flight-santiago-salvador.jpg": {
+    "title": "Dragon Flight",
+    "originalFilename": "Dragon-Housegold.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/dragon-flight-level-complete-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/dragon-flight-level-complete-santiago-salvador.jpg": {
+    "title": "Dragon Flight: Level Complete",
+    "originalFilename": "Dragon-Housegold2.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/easy-rider-highway-to-hell-santiago-salvador.jpg": {
+    "title": "Easy Rider: Highway to Hell",
+    "originalFilename": "EasyRider_Style_MainMenu.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/easy-rider-highway-to-hell-rough-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/easy-rider-highway-to-hell-line-art-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/easy-rider-highway-to-hell-coloring-the-helmet-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/easy-rider-highway-to-hell-coloring-the-rider-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/easy-rider-highway-to-hell-rough-santiago-salvador.jpg": {
+    "title": "Easy Rider: Highway to Hell: Rough",
+    "originalFilename": "IMAG6585.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/easy-rider-highway-to-hell-line-art-santiago-salvador.jpg": {
+    "title": "Easy Rider: Highway to Hell: Line Art",
+    "originalFilename": "IMAG6577.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/easy-rider-highway-to-hell-coloring-the-helmet-santiago-salvador.jpg": {
+    "title": "Easy Rider: Highway to Hell: Coloring the Helmet",
+    "originalFilename": "IMAG6584.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/easy-rider-highway-to-hell-coloring-the-rider-santiago-salvador.jpg": {
+    "title": "Easy Rider: Highway to Hell: Coloring the Rider",
+    "originalFilename": "IMAG6588.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/direwolf-run-santiago-salvador.jpg": {
+    "title": "Direwolf Run",
+    "originalFilename": "IMAG6807_1.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false
+  },
+  "Art/Game_Art_Screenshots/the-brain-bludgeoner-pulp-santiago-salvador.jpg": {
+    "title": "The Brain Bludgeoner: Pulp",
+    "originalFilename": "2.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false
+  },
+  "Art/Game_Art_Screenshots/project-x-escape-santiago-salvador.jpg": {
+    "title": "Project X Escape",
+    "originalFilename": "StreakerRunReskinEscape.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/project-x-escape-street-scene-notes-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/project-x-escape-chase-scene-notes-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/project-x-escape-street-scene-notes-santiago-salvador.jpg": {
+    "title": "Project X Escape: Street Scene Notes",
+    "originalFilename": "Scene-1.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/project-x-escape-chase-scene-notes-santiago-salvador.jpg": {
+    "title": "Project X Escape: Chase Scene Notes",
+    "originalFilename": "scene2.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/monster-x-characters-santiago-salvador.jpg": {
+    "title": "Monster X Characters",
+    "originalFilename": "All Characters.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/monster-x-characters-hybrid-and-security-guard-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/monster-x-characters-costume-1-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/monster-x-characters-costume-2-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/monster-x-characters-costume-3-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/monster-x-characters-costume-4-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/monster-x-characters-costume-5-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/monster-x-characters-scientist-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/monster-x-characters-mad-scientist-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/monster-x-characters-security-guard-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/monster-x-characters-security-guard-in-red-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/monster-x-characters-hybrid-and-security-guard-santiago-salvador.jpg": {
+    "title": "Monster X Characters: Hybrid and Security Guard",
+    "originalFilename": "PredatorHybrid-and-Security-Guard.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/monster-x-characters-costume-1-santiago-salvador.jpg": {
+    "title": "Monster X Characters: Costume 1",
+    "originalFilename": "mx1.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/monster-x-characters-costume-2-santiago-salvador.jpg": {
+    "title": "Monster X Characters: Costume 2",
+    "originalFilename": "mx3.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/monster-x-characters-costume-3-santiago-salvador.jpg": {
+    "title": "Monster X Characters: Costume 3",
+    "originalFilename": "mx4.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/monster-x-characters-costume-4-santiago-salvador.jpg": {
+    "title": "Monster X Characters: Costume 4",
+    "originalFilename": "suba.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/monster-x-characters-costume-5-santiago-salvador.jpg": {
+    "title": "Monster X Characters: Costume 5",
+    "originalFilename": "subc.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/monster-x-characters-scientist-santiago-salvador.jpg": {
+    "title": "Monster X Characters: Scientist",
+    "originalFilename": "sc1.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/monster-x-characters-mad-scientist-santiago-salvador.jpg": {
+    "title": "Monster X Characters: Mad Scientist",
+    "originalFilename": "sc2.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/monster-x-characters-security-guard-santiago-salvador.jpg": {
+    "title": "Monster X Characters: Security Guard",
+    "originalFilename": "g1.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/monster-x-characters-security-guard-in-red-santiago-salvador.jpg": {
+    "title": "Monster X Characters: Security Guard in Red",
+    "originalFilename": "g2.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/monster-x-rides-santiago-salvador.jpg": {
+    "title": "Monster X Rides",
+    "originalFilename": "hoverbike.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/monster-x-rides-hoverbike-painted-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/monster-x-rides-hoverboard-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/monster-x-rides-hoverway-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/monster-x-rides-powerbocks-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/monster-x-rides-hoverbike-painted-santiago-salvador.jpg": {
+    "title": "Monster X Rides: Hoverbike Painted",
+    "originalFilename": "hb-2.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/monster-x-rides-hoverboard-santiago-salvador.jpg": {
+    "title": "Monster X Rides: Hoverboard",
+    "originalFilename": "Hoverboard.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/monster-x-rides-hoverway-santiago-salvador.jpg": {
+    "title": "Monster X Rides: Hoverway",
+    "originalFilename": "Ride Upgrade 1 - Hoverway.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/monster-x-rides-powerbocks-santiago-salvador.jpg": {
+    "title": "Monster X Rides: Powerbocks",
+    "originalFilename": "Ride Upgrade 2 - Powerbocks.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/monster-x-3d-model-santiago-salvador.jpg": {
+    "title": "Monster X 3D Model",
+    "originalFilename": "x1.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/monster-x-3d-model-with-powerbocks-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/monster-x-3d-model-correction-notes-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/monster-x-3d-model-texture-sheet-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/monster-x-3d-model-guard-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/monster-x-3d-model-guard-correction-notes-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/monster-x-3d-model-with-powerbocks-santiago-salvador.jpg": {
+    "title": "Monster X 3D Model: With Powerbocks",
+    "originalFilename": "char1.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/monster-x-3d-model-correction-notes-santiago-salvador.jpg": {
+    "title": "Monster X 3D Model: Correction Notes",
+    "originalFilename": "MonsterX.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/monster-x-3d-model-texture-sheet-santiago-salvador.jpg": {
+    "title": "Monster X 3D Model: Texture Sheet",
+    "originalFilename": "monsterx(1).jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/monster-x-3d-model-guard-santiago-salvador.jpg": {
+    "title": "Monster X 3D Model: Guard",
+    "originalFilename": "g-1.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/monster-x-3d-model-guard-correction-notes-santiago-salvador.jpg": {
+    "title": "Monster X 3D Model: Guard Correction Notes",
+    "originalFilename": "guard.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/harry-gameplay-concept-santiago-salvador.jpg": {
+    "title": "Harry Gameplay Concept",
+    "originalFilename": "concept_gameplay.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/harry-gameplay-concept-how-blocking-works-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/harry-gameplay-concept-scarecrow-boss-script-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/harry-gameplay-concept-how-blocking-works-santiago-salvador.jpg": {
+    "title": "Harry Gameplay Concept: How Blocking Works",
+    "originalFilename": "how block works.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/harry-gameplay-concept-scarecrow-boss-script-santiago-salvador.jpg": {
+    "title": "Harry Gameplay Concept: Scarecrow Boss Script",
+    "originalFilename": "scarecrow script.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/harry-attack-animation-santiago-salvador.gif": {
+    "title": "Harry Attack Animation",
+    "originalFilename": "anim_hfh_right.gif",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/harry-attack-animation-line-test-santiago-salvador.gif",
+      "Art/Game_Art_Screenshots/harry-attack-animation-scarecrow-boss-santiago-salvador.gif"
+    ]
+  },
+  "Art/Game_Art_Screenshots/harry-attack-animation-line-test-santiago-salvador.gif": {
+    "title": "Harry Attack Animation: Line Test",
+    "originalFilename": "anim_attB.gif",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/harry-attack-animation-scarecrow-boss-santiago-salvador.gif": {
+    "title": "Harry Attack Animation: Scarecrow Boss",
+    "originalFilename": "SCARECROWVOMIT.gif",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/harry-and-the-monsters-santiago-salvador.jpg": {
+    "title": "Harry and the Monsters",
+    "originalFilename": "9018928910622967605.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false
+  },
+  "Art/Game_Art_Screenshots/red-sky-farm-background-santiago-salvador.jpg": {
+    "title": "Red Sky Farm Background",
+    "originalFilename": "farm.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false
+  },
+  "Art/Game_Art_Screenshots/jax-jail-break-lanny-santiago-salvador.jpg": {
+    "title": "Jax “Jail Break” Lanny",
+    "originalFilename": "Jax.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false
+  },
+  "Art/Game_Art_Screenshots/jumping-jax-character-sketches-santiago-salvador.jpg": {
+    "title": "Jumping Jax Character Sketches",
+    "originalFilename": "IMG_20121108_054156.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/jumping-jax-character-sketches-in-chains-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/jumping-jax-character-sketches-behind-bars-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/jumping-jax-character-sketches-in-chains-santiago-salvador.jpg": {
+    "title": "Jumping Jax Character Sketches: In Chains",
+    "originalFilename": "IMG_20121108_054212.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/jumping-jax-character-sketches-behind-bars-santiago-salvador.jpg": {
+    "title": "Jumping Jax Character Sketches: Behind Bars",
+    "originalFilename": "Lightbox_1354332343918.jpeg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/jumping-jaxs-jailbreak-on-a-phone-santiago-salvador.jpg": {
+    "title": "Jumping Jax’s Jailbreak on a Phone",
+    "originalFilename": "IMAG1568.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/jumping-jaxs-jailbreak-on-a-phone-pick-a-player-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/jumping-jaxs-jailbreak-on-a-phone-pick-a-player-santiago-salvador.jpg": {
+    "title": "Jumping Jax’s Jailbreak on a Phone: Pick a Player",
+    "originalFilename": "IMAG1570.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-drawings-santiago-salvador.jpg": {
+    "title": "Theseus vs. the Minotaur Drawings",
+    "originalFilename": "IMAG2210_1.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-drawings-horns-and-claws-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-drawings-minotaur-and-skull-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-drawings-the-gate-in-color-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-drawings-the-gate-in-ink-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-drawings-horns-and-claws-santiago-salvador.jpg": {
+    "title": "Theseus vs. the Minotaur Drawings: Horns and Claws",
+    "originalFilename": "IMAG2207.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-drawings-minotaur-and-skull-santiago-salvador.jpg": {
+    "title": "Theseus vs. the Minotaur Drawings: Minotaur and Skull",
+    "originalFilename": "IMAG2213.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-drawings-the-gate-in-color-santiago-salvador.jpg": {
+    "title": "Theseus vs. the Minotaur Drawings: The Gate in Color",
+    "originalFilename": "IMAG2208.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-drawings-the-gate-in-ink-santiago-salvador.jpg": {
+    "title": "Theseus vs. the Minotaur Drawings: The Gate in Ink",
+    "originalFilename": "IMAG2156.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-story-scenes-santiago-salvador.jpg": {
+    "title": "Theseus vs. the Minotaur Story Scenes",
+    "originalFilename": "laberynthenter.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-story-scenes-victory-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-story-scenes-death-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-story-scenes-entrance-sketch-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-story-scenes-victory-sketch-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-story-scenes-death-sketch-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-story-scenes-victory-santiago-salvador.jpg": {
+    "title": "Theseus vs. the Minotaur Story Scenes: Victory",
+    "originalFilename": "laberynthwin.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-story-scenes-death-santiago-salvador.jpg": {
+    "title": "Theseus vs. the Minotaur Story Scenes: Death",
+    "originalFilename": "laberynthdeath.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-story-scenes-entrance-sketch-santiago-salvador.jpg": {
+    "title": "Theseus vs. the Minotaur Story Scenes: Entrance Sketch",
+    "originalFilename": "IMAG0291.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-story-scenes-victory-sketch-santiago-salvador.jpg": {
+    "title": "Theseus vs. the Minotaur Story Scenes: Victory Sketch",
+    "originalFilename": "IMAG0292.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-story-scenes-death-sketch-santiago-salvador.jpg": {
+    "title": "Theseus vs. the Minotaur Story Scenes: Death Sketch",
+    "originalFilename": "IMAG0293.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-papercraft-santiago-salvador.jpg": {
+    "title": "Theseus vs. the Minotaur Papercraft",
+    "originalFilename": "IMAG4244_1.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-papercraft-finished-pair-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-papercraft-minotaur-template-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-papercraft-theseus-template-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-papercraft-finished-pair-santiago-salvador.jpg": {
+    "title": "Theseus vs. the Minotaur Papercraft: Finished Pair",
+    "originalFilename": "IMAG4237.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-papercraft-minotaur-template-santiago-salvador.jpg": {
+    "title": "Theseus vs. the Minotaur Papercraft: Minotaur Template",
+    "originalFilename": "IMAG4236.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-papercraft-theseus-template-santiago-salvador.jpg": {
+    "title": "Theseus vs. the Minotaur Papercraft: Theseus Template",
+    "originalFilename": "IMAG4202.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-early-levels-santiago-salvador.jpg": {
+    "title": "Theseus vs. the Minotaur Early Levels",
+    "originalFilename": "2013-07-03_20-51-36.png",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-early-levels-test-room-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-early-levels-room-4-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-early-levels-room-8-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-early-levels-room-5-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-early-levels-early-title-screen-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-early-levels-test-room-santiago-salvador.jpg": {
+    "title": "Theseus vs. the Minotaur Early Levels: Test Room",
+    "originalFilename": "2013-05-14_22-08-56.png",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-early-levels-room-4-santiago-salvador.jpg": {
+    "title": "Theseus vs. the Minotaur Early Levels: Room 4",
+    "originalFilename": "2013-07-03_20-48-54.png",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-early-levels-room-8-santiago-salvador.jpg": {
+    "title": "Theseus vs. the Minotaur Early Levels: Room 8",
+    "originalFilename": "2013-07-04_01-10-02.png",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-early-levels-room-5-santiago-salvador.jpg": {
+    "title": "Theseus vs. the Minotaur Early Levels: Room 5",
+    "originalFilename": "2014-02-15_18-48-27.png",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/theseus-vs-the-minotaur-early-levels-early-title-screen-santiago-salvador.jpg": {
+    "title": "Theseus vs. the Minotaur Early Levels: Early Title Screen",
+    "originalFilename": "tvm.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/the-labors-of-hercules-santiago-salvador.jpg": {
+    "title": "The Labors of Hercules",
+    "originalFilename": "IMAG4220_1.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/the-labors-of-hercules-hydra-and-lion-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/the-labors-of-hercules-fire-breathing-mare-and-giant-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/the-labors-of-hercules-hydra-and-lion-santiago-salvador.jpg": {
+    "title": "The Labors of Hercules: Hydra and Lion",
+    "originalFilename": "IMAG4221_1.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/the-labors-of-hercules-fire-breathing-mare-and-giant-santiago-salvador.jpg": {
+    "title": "The Labors of Hercules: Fire-Breathing Mare and Giant",
+    "originalFilename": "IMAG4224_1.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/cyclops-guard-santiago-salvador.jpg": {
+    "title": "Cyclops Guard",
+    "originalFilename": "IMAG0575_BURST002.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false
+  },
+  "Art/Game_Art_Screenshots/pixel-wizards-ninjas-and-priests-santiago-salvador.jpg": {
+    "title": "Pixel Wizards, Ninjas and Priests",
+    "originalFilename": "IMAG0968_BURST001.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/pixel-wizards-ninjas-and-priests-all-three-classes-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/pixel-wizards-ninjas-and-priests-all-three-classes-santiago-salvador.jpg": {
+    "title": "Pixel Wizards, Ninjas and Priests: All Three Classes",
+    "originalFilename": "IMAG1431_BURST002_COVER.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/roast-rider-ii-santiago-salvador.jpg": {
+    "title": "Roast Rider II",
+    "originalFilename": "IMAG3322_1.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/roast-rider-ii-gameplay-test-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/roast-rider-ii-alien-sketch-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/roast-rider-ii-alien-armor-sketch-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/roast-rider-ii-gameplay-test-santiago-salvador.jpg": {
+    "title": "Roast Rider II: Gameplay Test",
+    "originalFilename": "VIDEO0131.mp4",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/roast-rider-ii-alien-sketch-santiago-salvador.jpg": {
+    "title": "Roast Rider II: Alien Sketch",
+    "originalFilename": "alien for roast.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/roast-rider-ii-alien-armor-sketch-santiago-salvador.jpg": {
+    "title": "Roast Rider II: Alien Armor Sketch",
+    "originalFilename": "alien2.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/masters-of-the-universe-jumper-santiago-salvador.jpg": {
+    "title": "Masters of the Universe Jumper",
+    "originalFilename": "2013-09-01_23-07-46.png",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/masters-of-the-universe-jumper-climbing-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/masters-of-the-universe-jumper-skeleton-attack-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/masters-of-the-universe-jumper-climbing-santiago-salvador.jpg": {
+    "title": "Masters of the Universe Jumper: Climbing",
+    "originalFilename": "2013-09-01_23-13-36.png",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/masters-of-the-universe-jumper-skeleton-attack-santiago-salvador.jpg": {
+    "title": "Masters of the Universe Jumper: Skeleton Attack",
+    "originalFilename": "2013-09-01_23-22-44.png",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/holiday-slot-machine-symbols-santiago-salvador.jpg": {
+    "title": "Holiday Slot Machine Symbols",
+    "originalFilename": "IMAG5965.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/holiday-slot-machine-symbols-close-up-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/holiday-slot-machine-symbols-jacomi-games-logo-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/holiday-slot-machine-symbols-ink-drawings-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/holiday-slot-machine-symbols-first-sketches-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/holiday-slot-machine-symbols-close-up-santiago-salvador.jpg": {
+    "title": "Holiday Slot Machine Symbols: Close-up",
+    "originalFilename": "IMAG5964.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/holiday-slot-machine-symbols-jacomi-games-logo-santiago-salvador.jpg": {
+    "title": "Holiday Slot Machine Symbols: Jacomi Games Logo",
+    "originalFilename": "IMAG5962.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/holiday-slot-machine-symbols-ink-drawings-santiago-salvador.jpg": {
+    "title": "Holiday Slot Machine Symbols: Ink Drawings",
+    "originalFilename": "IMAG5956.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/holiday-slot-machine-symbols-first-sketches-santiago-salvador.jpg": {
+    "title": "Holiday Slot Machine Symbols: First Sketches",
+    "originalFilename": "IMAG5954.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/desert-heart-turnaround-santiago-salvador.jpg": {
+    "title": "Desert Heart Turnaround",
+    "originalFilename": "IMG_20150514_112051.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/desert-heart-turnaround-close-up-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/desert-heart-turnaround-pencil-stage-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/desert-heart-turnaround-close-up-santiago-salvador.jpg": {
+    "title": "Desert Heart Turnaround: Close-up",
+    "originalFilename": "IMG_20150514_112134~2.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/desert-heart-turnaround-pencil-stage-santiago-salvador.jpg": {
+    "title": "Desert Heart Turnaround: Pencil Stage",
+    "originalFilename": "IMG_20150513_174324.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/rusted-robot-fighters-santiago-salvador.jpg": {
+    "title": "Rusted Robot Fighters",
+    "originalFilename": "IMG_20150908_225650.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/rusted-robot-fighters-fista-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/rusted-robot-fighters-vladcula-santiago-salvador.jpg",
+      "Art/Game_Art_Screenshots/rusted-robot-fighters-she-angel-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/rusted-robot-fighters-fista-santiago-salvador.jpg": {
+    "title": "Rusted Robot Fighters: Fista",
+    "originalFilename": "IMG_20150908_225700.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/rusted-robot-fighters-vladcula-santiago-salvador.jpg": {
+    "title": "Rusted Robot Fighters: Vladcula",
+    "originalFilename": "IMG_20150908_225707.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/rusted-robot-fighters-she-angel-santiago-salvador.jpg": {
+    "title": "Rusted Robot Fighters: She-Angel",
+    "originalFilename": "IMG_20150908_225744.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/trench-coat-gunman-turnaround-santiago-salvador.jpg": {
+    "title": "Trench Coat Gunman Turnaround",
+    "originalFilename": "IMG_20160107_141402.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false
+  },
+  "Art/Game_Art_Screenshots/cubed-subject-c-santiago-salvador.jpg": {
+    "title": "Cubed: Subject C",
+    "originalFilename": "Lightbox_1352611587156.jpeg",
+    "titleSource": "image-reviewed",
+    "featured": false
+  },
+  "Art/Game_Art_Screenshots/timber-fighters-dojo-stage-santiago-salvador.jpg": {
+    "title": "Timber Fighters Dojo Stage",
+    "originalFilename": "2014-09-11_13-04-22.png",
+    "titleSource": "image-reviewed",
+    "featured": false
+  },
+  "Art/Game_Art_Screenshots/pulp-santiago-salvador.jpg": {
+    "title": "Pulp",
+    "originalFilename": "IMG_20251023_162932306.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingImages": [
+      "Art/Game_Art_Screenshots/pulp-ink-stage-santiago-salvador.jpg"
+    ]
+  },
+  "Art/Game_Art_Screenshots/pulp-ink-stage-santiago-salvador.jpg": {
+    "title": "Pulp: Ink Stage",
+    "originalFilename": "IMG_20251021_174126741.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
+  },
+  "Art/Game_Art_Screenshots/hogan-park-pythons-santiago-salvador.jpg": {
+    "title": "Hogan Park Pythons",
+    "originalFilename": "IMG_20260412_172458231.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false
+  },
+  "Art/Game_Art_Screenshots/clan-drop-game-environment-concept-art-marker-version-santiago-salvador.jpg": {
+    "title": "Clan Drop Game Environment Concept Art: Marker Version",
+    "originalFilename": "IMAG4865_1.jpg",
+    "titleSource": "image-reviewed",
+    "featured": false,
+    "supportingOnly": true,
+    "curationReason": "Shown after its parent piece in the lightbox."
   }
 }

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom action figures by Santiago Salvador</title>
+  <meta name="description" content="Custom action figures, sculptures and toy packaging by Santiago Salvador: Heletaur, King Koopa, Ghost Rider, Shredder, the Ninja Turtles and more.">
+  <meta name="theme-color" content="#060709">
+  <link rel="canonical" href="https://santiagosalvador.com/figures.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://santiagosalvador.com/figures.html">
+  <meta property="og:title" content="Custom action figures by Santiago Salvador">
+  <meta property="og:description" content="Sculpted, kitbashed, repainted and sealed on cards I designed.">
+  <meta property="og:image" content="https://santiagosalvador.com/assets/images/figures/heletaur-ii-1.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/gallery.css">
+  <link rel="stylesheet" href="assets/css/lightbox.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <link rel="stylesheet" href="assets/css/figures.css">
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="container-wide nav-container">
+      <a href="index.html#hero" class="nav-brand">
+        <img src="images/santiago-salvador-portrait.webp" alt="Santiago Salvador Avatar" class="nav-avatar">
+        <span class="nav-title">Santiago Salvador</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html#gallery" class="nav-link">Art</a></li>
+        <li><a href="figures.html" class="nav-link active" aria-current="page">Figures</a></li>
+        <li><a href="index.html#prints" class="nav-link">Prints</a></li>
+        <li><a href="index.html#labels" class="nav-link">Game labels</a></li>
+        <li><a href="index.html#games" class="nav-link">Games</a></li>
+        <li><a href="index.html#music" class="nav-link">Music</a></li>
+        <li><a href="index.html#poetry" class="nav-link">Poetry</a></li>
+        <li><a href="index.html#about" class="nav-link">About</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="index.html#contact" class="btn btn-primary btn-sm">Contact</a>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg width="22" height="22" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"/></svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <ul class="mobile-nav-links">
+        <li><a href="index.html#gallery" class="mobile-nav-link">Art</a></li>
+        <li><a href="figures.html" class="mobile-nav-link" aria-current="page">Figures</a></li>
+        <li><a href="index.html#prints" class="mobile-nav-link">Prints</a></li>
+        <li><a href="index.html#labels" class="mobile-nav-link">Game labels</a></li>
+        <li><a href="index.html#games" class="mobile-nav-link">Games</a></li>
+        <li><a href="index.html#music" class="mobile-nav-link">Music</a></li>
+        <li><a href="index.html#poetry" class="mobile-nav-link">Poetry</a></li>
+        <li><a href="index.html#about" class="mobile-nav-link">About</a></li>
+        <li><a href="index.html#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container-wide figures-page">
+    <header class="figures-intro">
+      <h1>Custom action figures</h1>
+      <p>I sculpt, kitbash and repaint toys that should have existed, then design the cards they hang on. Pick a figure to see more photos, or skip to <a href="#collection">my toy collection</a>.</p>
+    </header>
+
+    <ul class="filter-pills" aria-label="Show figures by how they were made">
+      <li><button class="filter-btn active" data-kind="all" aria-pressed="true">All</button></li>
+      <li><button class="filter-btn" data-kind="package" aria-pressed="false">With packaging</button></li>
+      <li><button class="filter-btn" data-kind="sculpt" aria-pressed="false">Sculpted</button></li>
+      <li><button class="filter-btn" data-kind="kitbash" aria-pressed="false">Kitbashed</button></li>
+      <li><button class="filter-btn" data-kind="paint" aria-pressed="false">Repainted</button></li>
+    </ul>
+
+    <ul class="figures-grid" id="figures-grid"></ul>
+    <noscript>Turn on JavaScript to see the figures, or find them at <a href="https://www.instagram.com/spacechakra/">instagram.com/spacechakra</a>.</noscript>
+
+    <section class="figures-process" aria-labelledby="process-title">
+      <h2 class="section-title" id="process-title">On the workbench</h2>
+      <div class="process-grid">
+        <figure><img src="assets/images/figures/process-1.webp" alt="" width="640" height="640" loading="lazy"><figcaption>Painting a third Heletaur</figcaption></figure>
+        <figure><img src="assets/images/figures/process-2.webp" alt="" width="640" height="640" loading="lazy"><figcaption>Two chests blended into one</figcaption></figure>
+        <figure><img src="assets/images/figures/process-3.webp" alt="" width="640" height="640" loading="lazy"><figcaption>A Kang head, freshly sculpted</figcaption></figure>
+        <figure><img src="assets/images/figures/process-4.webp" alt="" width="640" height="640" loading="lazy"><figcaption>A Doctor Doom face in its mold</figcaption></figure>
+        <figure><img src="assets/images/figures/process-5.webp" alt="" width="640" height="640" loading="lazy"><figcaption>Ghost Rider’s flames, before the body</figcaption></figure>
+        <figure><img src="assets/images/figures/process-6.webp" alt="" width="640" height="640" loading="lazy"><figcaption>A brick box for molding a Skeletor head</figcaption></figure>
+        <figure><img src="assets/images/figures/process-7.webp" alt="" width="640" height="640" loading="lazy"><figcaption>King Koopa’s new crown</figcaption></figure>
+        <figure><img src="assets/images/figures/process-8.webp" alt="" width="640" height="640" loading="lazy"><figcaption>A donor body and a rotary tool</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="figures-shelf" id="collection" aria-labelledby="shelf-title">
+      <h2 class="section-title" id="shelf-title">My collection</h2>
+      <p>My shelves over the years. My customs are mixed in with toys I collected.</p>
+      <ul class="shelf-grid" id="shelf-grid"></ul>
+      <button type="button" class="btn btn-outline" id="shelf-more" hidden></button>
+    </section>
+
+    <section class="figures-contact">
+      <h2 class="section-title">Want one made?</h2>
+      <p>Tell me the character, the scale and whether you want it on a card.</p>
+      <a class="btn btn-primary" href="mailto:info@spacechakra.com?subject=Custom%20figure%20inquiry">Ask about a custom figure</a>
+      <p class="figures-note">These are one-of-a-kind fan pieces. Characters, names and logos belong to their owners, who did not make or endorse them.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <a href="index.html#hero" class="footer-logo">Santiago Salvador</a>
+        <div>
+          <h3>On this site</h3>
+          <ul>
+            <li><a href="index.html#gallery">Art</a></li>
+            <li><a href="figures.html">Figures</a></li>
+            <li><a href="index.html#prints">Prints</a></li>
+            <li><a href="index.html#labels">Game labels</a></li>
+            <li><a href="index.html#games">Games</a></li>
+            <li><a href="index.html#music">Music</a></li>
+            <li><a href="index.html#poetry">Poetry</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Find me</h3>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/santiagosalvador/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://www.mobygames.com/person/223924/santiago-salvador/" target="_blank" rel="noopener">MobyGames</a></li>
+            <li><a href="https://www.youtube.com/@spacechakra" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://www.instagram.com/spacechakra/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://twitter.com/oWellWtvrNvrmnd" target="_blank" rel="noopener">X</a></li>
+            <li><a href="https://github.com/SpaceChakra" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Games and support</h3>
+          <ul>
+            <li><a href="https://www.spacechakra.com/" target="_blank" rel="noopener">SpaceChakra</a></li>
+            <li><a href="https://spacechakra.itch.io" target="_blank" rel="noopener">itch.io</a></li>
+            <li><a href="https://patreon.com/spacechakra" target="_blank" rel="noopener">Patreon</a></li>
+            <li><a href="https://ko-fi.com/spacechakra" target="_blank" rel="noopener">Ko-fi</a></li>
+            <li><a href="https://buymeacoffee.com/spacechakra" target="_blank" rel="noopener">Buy Me a Coffee</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-copy">&copy; 2026 Santiago Salvador</p>
+    </div>
+  </footer>
+
+  <div class="lightbox-modal" id="lightbox-modal" role="dialog" aria-modal="true">
+    <button class="lightbox-btn lightbox-btn-close" aria-label="Close">✕</button>
+    <button class="lightbox-btn lightbox-btn-prev" aria-label="Previous">❮</button>
+    <button class="lightbox-btn lightbox-btn-next" aria-label="Next">❯</button>
+
+    <div class="lightbox-content">
+      <div class="lightbox-img-wrap">
+        <img src="" alt="" class="lightbox-img">
+      </div>
+      <div class="lightbox-caption">
+        <div>
+          <h3 class="lightbox-title"></h3>
+          <p class="lightbox-meta"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/data/figures.js"></script>
+  <script src="assets/js/lightbox.js"></script>
+  <script src="assets/js/figures.js"></script>
+</body>
+</html>
