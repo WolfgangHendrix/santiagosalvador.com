@@ -32,6 +32,7 @@ const MusicPlayer = (function() {
       playlist = window.MUSIC_DATA;
       loadTrack(0, false);
       renderPlaylist(playlist);
+      renderTrackList();
     } else {
       fetch('assets/data/music.json')
         .then(r => r.json())
@@ -40,6 +41,7 @@ const MusicPlayer = (function() {
           if (playlist.length > 0) {
             loadTrack(0, false);
             renderPlaylist(playlist);
+            renderTrackList();
           }
         })
         .catch(err => console.error('Error loading music:', err));
@@ -51,6 +53,8 @@ const MusicPlayer = (function() {
 
     audio.addEventListener('play', () => {
       isPlaying = true;
+      // The bar stays out of the way until there is something to control.
+      document.body.classList.add('player-open');
       updateUI();
     });
     audio.addEventListener('pause', () => {
@@ -147,6 +151,7 @@ const MusicPlayer = (function() {
   }
 
   function updateUI() {
+    if (playlist[currentIndex]) highlightPlaylistItem(playlist[currentIndex].id);
     if (playBtn) {
       playBtn.setAttribute('aria-label', isPlaying ? 'Pause audio' : 'Play audio');
       playBtn.setAttribute('title', isPlaying ? 'Pause' : 'Play');
@@ -193,7 +198,33 @@ const MusicPlayer = (function() {
     });
   }
 
+  /** The full list in the Music section. */
+  function renderTrackList() {
+    const list = document.getElementById('track-list');
+    if (!list) return;
+    list.replaceChildren(...playlist.map((track, index) => {
+      const item = document.createElement('li');
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.dataset.trackId = track.id;
+      const title = document.createElement('b');
+      title.textContent = track.title;
+      const album = document.createElement('span');
+      album.textContent = track.album;
+      button.append(title, album);
+      button.addEventListener('click', () => {
+        if (index === currentIndex && document.body.classList.contains('player-open')) togglePlay();
+        else loadTrack(index, true);
+      });
+      item.append(button);
+      return item;
+    }));
+  }
+
   function highlightPlaylistItem(trackId) {
+    document.querySelectorAll('#track-list button').forEach(el => {
+      el.classList.toggle('active', Number(el.dataset.trackId) === trackId && document.body.classList.contains('player-open'));
+    });
     if (!listContainer) return;
     listContainer.querySelectorAll('.playlist-item').forEach(el => {
       if (parseInt(el.dataset.id) === trackId) el.classList.add('active');

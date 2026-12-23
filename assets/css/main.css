@@ -17,16 +17,16 @@
   --accent-gold-hover: #f8c471;
   --accent-gold-glow: rgba(245, 176, 65, 0.25);
   
-  --accent-cyan: #00e5ff;
-  --accent-cyan-glow: rgba(0, 229, 255, 0.25);
+  --accent-cyan: #f5b041;
+  --accent-cyan-glow: rgba(245, 176, 65, 0.25);
   
-  --accent-purple: #a855f7;
-  --accent-emerald: #10b981;
+  --accent-purple: #f5b041;
+  --accent-emerald: #f5b041;
   --accent-rose: #f43f5e;
   
   --text-primary: #f3f4f6;
   --text-secondary: #9ca3af;
-  --text-muted: #6b7280;
+  --text-muted: #8b93a1;
   --text-bright: #ffffff;
   
   --font-signature: 'Cookie', cursive;
@@ -43,7 +43,7 @@
   --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.6);
   --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.8);
   --shadow-gold: 0 0 25px rgba(245, 176, 65, 0.3);
-  --shadow-cyan: 0 0 25px rgba(0, 229, 255, 0.3);
+  --shadow-cyan: 0 0 25px rgba(245, 176, 65, 0.3);
 
   --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
   --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -99,9 +99,9 @@ body {
   letter-spacing: 1.5px;
   margin-bottom: 14px;
 }
-.section-tag.cyan { background: rgba(0, 229, 255, 0.1); border-color: rgba(0, 229, 255, 0.25); color: var(--accent-cyan); }
-.section-tag.emerald { background: rgba(16, 185, 129, 0.1); border-color: rgba(16, 185, 129, 0.25); color: var(--accent-emerald); }
-.section-tag.purple { background: rgba(168, 85, 247, 0.1); border-color: rgba(168, 85, 247, 0.25); color: var(--accent-purple); }
+.section-tag.cyan { background: rgba(245, 176, 65, 0.1); border-color: rgba(245, 176, 65, 0.25); color: var(--accent-cyan); }
+.section-tag.emerald { background: rgba(245, 176, 65, 0.1); border-color: rgba(245, 176, 65, 0.25); color: var(--accent-emerald); }
+.section-tag.purple { background: rgba(245, 176, 65, 0.1); border-color: rgba(245, 176, 65, 0.25); color: var(--accent-purple); }
 
 .section-title {
   font-family: var(--font-heading);
@@ -172,22 +172,22 @@ body {
 .btn-cyan {
   background: var(--accent-cyan);
   color: #060709;
-  box-shadow: 0 4px 15px rgba(0, 229, 255, 0.3);
+  box-shadow: 0 4px 15px rgba(245, 176, 65, 0.3);
 }
 .btn-cyan:hover {
-  background: #5df2ff;
+  background: var(--accent-gold-hover);
   transform: translateY(-2px);
-  box-shadow: 0 8px 25px rgba(0, 229, 255, 0.45);
+  box-shadow: 0 8px 25px rgba(245, 176, 65, 0.45);
 }
 .btn-emerald {
   background: var(--accent-emerald);
   color: #ffffff;
-  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+  box-shadow: 0 4px 15px rgba(245, 176, 65, 0.3);
 }
 .btn-emerald:hover {
-  background: #34d399;
+  background: var(--accent-gold-hover);
   transform: translateY(-2px);
-  box-shadow: 0 8px 25px rgba(16, 185, 129, 0.45);
+  box-shadow: 0 8px 25px rgba(245, 176, 65, 0.45);
 }
 .btn-sm { padding: 8px 16px; font-size: 0.85rem; border-radius: var(--radius-sm); }
 
@@ -201,6 +201,6 @@ body {
   letter-spacing: 0.5px;
 }
 .badge-gold { background: rgba(245, 176, 65, 0.2); color: var(--accent-gold); }
-.badge-cyan { background: rgba(0, 229, 255, 0.2); color: var(--accent-cyan); }
-.badge-purple { background: rgba(168, 85, 247, 0.2); color: var(--accent-purple); }
-.badge-emerald { background: rgba(16, 185, 129, 0.2); color: var(--accent-emerald); }
+.badge-cyan { background: rgba(245, 176, 65, 0.2); color: var(--accent-cyan); }
+.badge-purple { background: rgba(245, 176, 65, 0.2); color: var(--accent-purple); }
+.badge-emerald { background: rgba(245, 176, 65, 0.2); color: var(--accent-emerald); }

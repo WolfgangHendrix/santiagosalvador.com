@@ -1,82 +1,89 @@
 [
   {
-    "id": "bonecleaver",
-    "title": "Bone Cleaver",
-    "genre": "Hack & Slash / Arcade",
-    "tagline": "Survive the ancient crypts with relentless combat.",
-    "playUrl": "https://bonecleaver.vercel.app/",
-    "capsule": "assets/images/games/bonecleaver/bone-cleaver-main-capsule.jpg",
-    "hero": "assets/images/games/bonecleaver/bone-cleaver-hero.jpg",
-    "badge": "Top Played"
+    "id": "ringout",
+    "title": "Boxer's Heart",
+    "genre": "Fight-night boxing",
+    "tagline": "Read the tell. Dodge the opposite way. Punish the opening.",
+    "playUrl": "https://spacechakra.itch.io/boxersheart-demo",
+    "moreUrl": "https://www.spacechakra.com/boxersheart/",
+    "capsule": "assets/images/games/ringout/cover.webp"
   },
   {
-    "id": "plex78",
-    "title": "PLEX-78",
-    "genre": "Action / Retro CRT Terminal",
-    "tagline": "Vintage terminal aesthetic meets modern browser bullet hell.",
-    "playUrl": "https://plex-78.vercel.app/",
-    "capsule": "assets/images/games/plex78/plex-78-main-capsule.jpg",
-    "hero": "assets/images/games/plex78/plex-78-hero.jpg",
-    "badge": "CRT Retro"
-  },
-  {
-    "id": "vectorinterceptor",
-    "title": "Vector Interceptor 2600",
-    "genre": "Arcade / Vector Defense",
-    "tagline": "Missile Command energy on a razor-sharp neon vector grid.",
-    "playUrl": "https://missilecommand-tds.vercel.app/",
-    "capsule": "assets/images/games/vectorinterceptor/vector-interceptor-2600-main-capsule.jpg",
-    "hero": "assets/images/games/vectorinterceptor/vector-interceptor-2600-hero.jpg",
-    "badge": "Vector Neon"
-  },
-  {
-    "id": "roadtripracer",
-    "title": "Road Trip Racer",
-    "genre": "Physics Racer / Adventure",
-    "tagline": "Two pedals, candy-colored hills, gas stops, and cozy vibes.",
-    "playUrl": "https://road-trip-racer.vercel.app/hcrr.html",
-    "capsule": "assets/images/games/roadtripracer/road-trip-racer-main-capsule.jpg",
-    "hero": "assets/images/games/roadtripracer/road-trip-racer-hero.jpg",
-    "badge": "Cozy Arcade"
-  },
-  {
-    "id": "bitrot",
-    "title": "Bit-Rot",
-    "genre": "Glitch / Puzzle",
-    "tagline": "Corruption spreads. Outpace entropy in a decaying digital system.",
-    "playUrl": "https://asymptoticbitrot.vercel.app/",
-    "capsule": "assets/images/games/bitrot/bit-rot-main-capsule.jpg",
-    "hero": "assets/images/games/bitrot/bit-rot-hero.jpg",
-    "badge": "Experimental"
-  },
-  {
-    "id": "echoeevoid",
-    "title": "Echoee Void",
-    "genre": "Text Horror / Narrative",
-    "tagline": "Darkness in deep space. Read carefully; choose poorly.",
-    "playUrl": "https://textbased-horror.vercel.app/",
-    "capsule": "assets/images/games/echoeevoid/echoee-void-main-capsule.jpg",
-    "hero": "assets/images/games/echoeevoid/echoee-void-hero.jpg",
-    "badge": "Dark Horror"
-  },
-  {
-    "id": "cosmicvibes",
-    "title": "Cosmic Vibes",
-    "genre": "Ambient / Audio Alignment",
-    "tagline": "Tune your senses. Relaxing browser sound tool.",
-    "playUrl": "https://cosmic-vibes-chakra-alignment.vercel.app/",
-    "capsule": "assets/images/games/cosmicvibes/cosmic-vibes-main-capsule.jpg",
-    "hero": "assets/images/games/cosmicvibes/cosmic-vibes-hero.jpg",
-    "badge": "Audio Tool"
+    "id": "bombaz",
+    "title": "BOMBAZ",
+    "genre": "Explosive tower climb",
+    "tagline": "Drop bombs, climb a collapsing tower and outrun the Void.",
+    "playUrl": "https://spacechakra.itch.io/bombaz-demo",
+    "moreUrl": "https://www.spacechakra.com/bombaz/",
+    "capsule": "assets/images/games/bombaz/cover.webp"
   },
   {
     "id": "neighborwars",
     "title": "Neighbor Wars",
-    "genre": "Multiplayer / Action",
-    "tagline": "Chaotic neighborhood multiplayer skirmishes.",
-    "playUrl": "https://neighborwars.vercel.app/",
-    "capsule": "assets/images/games/neighborwars/neighbor-wars-main-capsule.jpg",
-    "hero": "assets/images/games/neighborwars/neighbor-wars-hero.jpg",
-    "badge": "Multiplayer"
+    "genre": "Artillery duels",
+    "tagline": "Defend your block in a turn-based duel between two houses.",
+    "playUrl": "https://spacechakra.itch.io/neighborwars-demo",
+    "moreUrl": "https://www.spacechakra.com/neighborwars/",
+    "capsule": "assets/images/games/neighborwars/cover.webp"
+  },
+  {
+    "id": "superzoeluna",
+    "title": "Super Zoe Luna",
+    "genre": "Voxel shoot-'em-up",
+    "tagline": "Wipe squads for power-ups, evolve your wingmates and beat six bosses.",
+    "playUrl": "https://spacechakra.itch.io/superzoeluna-demo",
+    "moreUrl": "https://spacechakra.itch.io/superzoeluna",
+    "capsule": "assets/images/games/superzoeluna/cover.webp"
+  },
+  {
+    "id": "supershaktisol",
+    "title": "Super Shakti Sol",
+    "genre": "Voxel run-and-gun",
+    "tagline": "Drive the Solar Jeep, free the Sun-Crew and outlast six bosses.",
+    "playUrl": "https://spacechakra.itch.io/super-shakti-sol-demo",
+    "moreUrl": "https://spacechakra.itch.io/super-shakti-sol",
+    "capsule": "assets/images/games/supershaktisol/cover.webp"
+  },
+  {
+    "id": "bonecleaver",
+    "title": "Bone Cleaver",
+    "playUrl": "https://bonecleaver.vercel.app/",
+    "older": true
+  },
+  {
+    "id": "plex78",
+    "title": "PLEX-78",
+    "playUrl": "https://plex-78.vercel.app/",
+    "older": true
+  },
+  {
+    "id": "vectorinterceptor",
+    "title": "Vector Interceptor 2600",
+    "playUrl": "https://missilecommand-tds.vercel.app/",
+    "older": true
+  },
+  {
+    "id": "roadtripracer",
+    "title": "Road Trip Racer",
+    "playUrl": "https://road-trip-racer.vercel.app/hcrr.html",
+    "older": true
+  },
+  {
+    "id": "bitrot",
+    "title": "Bit-Rot",
+    "playUrl": "https://asymptoticbitrot.vercel.app/",
+    "older": true
+  },
+  {
+    "id": "echoeevoid",
+    "title": "Echoee Void",
+    "playUrl": "https://textbased-horror.vercel.app/",
+    "older": true
+  },
+  {
+    "id": "cosmicvibes",
+    "title": "Cosmic Vibes",
+    "playUrl": "https://cosmic-vibes-chakra-alignment.vercel.app/",
+    "older": true
   }
 ]

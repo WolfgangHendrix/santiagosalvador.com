@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
   LabelsHub.init();
   MusicPlayer.init();
   renderGames();
+  trackCurrentSection();
 
   // 3. Navbar scroll effect & Mobile Menu
   const navbar = document.querySelector('.navbar');
@@ -119,62 +120,72 @@ devils do develop deep despair.`
 
 function renderGames() {
   const grid = document.getElementById('games-grid');
+  const older = document.getElementById('games-older');
   const games = window.GAMES_DATA;
   if (!grid || !Array.isArray(games)) return;
 
-  const badgeClass = {
-    'Top Played': 'badge-gold',
-    'CRT Retro': 'badge-cyan',
-    'Vector Neon': 'badge-purple',
-    'Cozy Arcade': 'badge-emerald',
-    'Experimental': 'badge-purple',
-    'Dark Horror': 'badge-purple',
-    'Audio Tool': 'badge-cyan',
-    'Multiplayer': 'badge-emerald'
+  const link = (href, text, className = '') => {
+    const a = document.createElement('a');
+    a.href = href;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.className = className;
+    a.textContent = text;
+    return a;
   };
 
-  grid.replaceChildren();
-  games.forEach(game => {
-    const card = document.createElement('div');
+  grid.replaceChildren(...games.filter(game => !game.older).map(game => {
+    const card = document.createElement('article');
     card.className = 'game-card';
-
-    const thumbWrap = document.createElement('div');
-    thumbWrap.className = 'game-thumb-wrap';
-    const badge = document.createElement('span');
-    badge.className = `badge ${badgeClass[game.badge] || 'badge-cyan'} game-badge`;
-    badge.textContent = game.badge || 'Play';
+    const cover = link(game.moreUrl, '', 'game-cover');
     const img = document.createElement('img');
     img.src = game.capsule;
     img.alt = game.title;
-    img.className = 'game-thumb';
     img.loading = 'lazy';
-    thumbWrap.append(badge, img);
-
-    const content = document.createElement('div');
-    content.className = 'game-content';
+    cover.append(img);
     const title = document.createElement('h3');
-    title.className = 'game-title';
     title.textContent = game.title;
-    const genre = document.createElement('span');
-    genre.className = 'game-genre';
-    genre.textContent = game.genre;
     const tagline = document.createElement('p');
-    tagline.className = 'game-tagline';
     tagline.textContent = game.tagline;
     const actions = document.createElement('div');
     actions.className = 'game-actions';
-    const play = document.createElement('a');
-    play.href = game.playUrl;
-    play.target = '_blank';
-    play.rel = 'noopener';
-    play.className = 'btn btn-cyan btn-sm';
-    play.style.width = '100%';
-    play.textContent = 'Play in Browser ↗';
-    actions.appendChild(play);
-    content.append(title, genre, tagline, actions);
-    card.append(thumbWrap, content);
-    grid.appendChild(card);
-  });
+    const play = link(game.playUrl, 'Play free demo', 'btn btn-primary btn-sm');
+    play.setAttribute('aria-label', `Play the free ${game.title} demo`);
+    const more = link(game.moreUrl, 'Full game', 'btn btn-outline btn-sm');
+    more.setAttribute('aria-label', `See the full ${game.title} game`);
+    actions.append(play, more);
+    card.append(cover, title, tagline, actions);
+    return card;
+  }));
+
+  const experiments = games.filter(game => game.older);
+  if (older && experiments.length) {
+    older.replaceChildren('Older experiments: ');
+    experiments.forEach((game, i) => older.append(i ? ', ' : '', link(game.playUrl, game.title)));
+    older.append('.');
+  }
+}
+
+/** Underline the menu item for the section on screen. */
+function trackCurrentSection() {
+  const links = [...document.querySelectorAll('.nav-link, .mobile-nav-link')];
+  const sections = [...new Set(links.map(a => a.getAttribute('href')))]
+    .map(href => document.querySelector(href)).filter(Boolean);
+  const update = () => {
+    const line = window.innerHeight * 0.35;
+    const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+    let current = sections.filter(s => s.getBoundingClientRect().top <= line).pop();
+    if (atEnd) current = sections[sections.length - 1];
+    links.forEach(a => {
+      const on = Boolean(current) && a.getAttribute('href') === `#${current.id}`;
+      a.classList.toggle('active', on);
+      if (on) a.setAttribute('aria-current', 'true');
+      else a.removeAttribute('aria-current');
+    });
+  };
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
 }
 
 // Unlisted personal archive shortcut. This is navigation, not access control.

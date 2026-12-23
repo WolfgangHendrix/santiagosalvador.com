@@ -39,7 +39,9 @@
         "image": "https://santiagosalvador.com/images/santiago-salvador-portrait.jpg",
         "description": "California-based artist, game developer, and sound designer. Creator of SpaceChakra games, retro cartridge replacement labels, and original art.",
         "sameAs": [
-          "https://spacechakra.com",
+          "https://www.spacechakra.com/",
+          "https://www.linkedin.com/in/santiagosalvador/",
+          "https://www.mobygames.com/person/223924/santiago-salvador/",
           "https://www.youtube.com/@spacechakra",
           "https://patreon.com/spacechakra",
           "https://spacechakra.itch.io",
@@ -68,6 +70,7 @@
   <link rel="stylesheet" href="assets/css/components.css">
   <link rel="stylesheet" href="assets/css/gallery.css">
   <link rel="stylesheet" href="assets/css/lightbox.css">
+  <link rel="stylesheet" href="assets/css/home.css">
 </head>
 <body>
 
@@ -82,18 +85,17 @@
       </a>
 
       <ul class="nav-links">
-        <li><a href="#gallery" class="nav-link">Art Gallery</a></li>
+        <li><a href="#gallery" class="nav-link">Art</a></li>
         <li><a href="#prints" class="nav-link">Prints</a></li>
-        <li><a href="#labels" class="nav-link">Free Game Labels</a></li>
-        <li><a href="#spacechakra" class="nav-link">SpaceChakra Games</a></li>
-        <li><a href="#music" class="nav-link">Music Lounge</a></li>
+        <li><a href="#labels" class="nav-link">Game labels</a></li>
+        <li><a href="#games" class="nav-link">Games</a></li>
+        <li><a href="#music" class="nav-link">Music</a></li>
         <li><a href="#poetry" class="nav-link">Poetry</a></li>
         <li><a href="#about" class="nav-link">About</a></li>
-        <li><a href="#contact" class="nav-link">Commissions</a></li>
       </ul>
 
       <div class="nav-actions">
-        <a href="#contact" class="btn btn-primary btn-sm">Discuss a Commission</a>
+        <a href="#contact" class="btn btn-primary btn-sm">Contact</a>
       </div>
 
       <!-- Mobile Hamburger Button -->
@@ -105,88 +107,59 @@
     <!-- Mobile Navigation Drawer -->
     <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
       <ul class="mobile-nav-links">
-        <li><a href="#gallery" class="mobile-nav-link">🎨 Art Gallery</a></li>
-        <li><a href="#prints" class="mobile-nav-link">Studio Prints</a></li>
-        <li><a href="#labels" class="mobile-nav-link">🏷️ Free Game Labels</a></li>
-        <li><a href="#spacechakra" class="mobile-nav-link">🎮 SpaceChakra Games</a></li>
-        <li><a href="#music" class="mobile-nav-link">🎵 Music Lounge</a></li>
-        <li><a href="#poetry" class="mobile-nav-link">📜 Poetry & Words</a></li>
-        <li><a href="#about" class="mobile-nav-link">👤 About Santiago</a></li>
-        <li><a href="#contact" class="mobile-nav-link">✉️ Commissions & Contact</a></li>
+        <li><a href="#gallery" class="mobile-nav-link">Art</a></li>
+        <li><a href="#prints" class="mobile-nav-link">Prints</a></li>
+        <li><a href="#labels" class="mobile-nav-link">Game labels</a></li>
+        <li><a href="#games" class="mobile-nav-link">Games</a></li>
+        <li><a href="#music" class="mobile-nav-link">Music</a></li>
+        <li><a href="#poetry" class="mobile-nav-link">Poetry</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
       </ul>
-      <div class="mobile-nav-actions">
-        <a href="#contact" class="btn btn-primary btn-sm mobile-nav-link">Discuss a Commission</a>
-      </div>
     </div>
   </nav>
 
   <!-- ========================================================================
-       HERO SECTION (Atmospheric Video Header with Centered Rosette Alignment)
+       HERO: name, two ways in, and the actual artwork
        ======================================================================== -->
-  <header class="hero-section" id="hero">
-    <!-- Top Block: Title & Tagline sitting gracefully above the rosette circle -->
-    <div class="hero-top-block">
-      <h1 class="hero-title">Santiago Salvador</h1>
-      <p class="hero-tagline">Creator & Arranger of Art, Music, Words and Programs</p>
-    </div>
-
-    <!-- Dead Center Rosette: Circular Avatar anchored at 50% 50% matching video aperture -->
-    <div class="hero-avatar-wrap">
-      <a href="#gallery" class="hero-avatar-link" title="Enter Portfolio">
-        <img src="images/santiago-salvador-portrait.webp" alt="Santiago Salvador Avatar" class="hero-avatar">
-      </a>
-    </div>
-
-    <!-- Bottom Block: Buttons sitting gracefully below the rosette circle -->
-    <div class="hero-bottom-block">
-      <div class="hero-buttons">
-        <a href="#gallery" class="btn btn-primary">
-          <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M4.502 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/><path d="M14.002 13a2 2 0 0 1-2 2h-10a2 2 0 0 1-2-2V5A2 2 0 0 1 2 3a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v8a2 2 0 0 1-1.998 2zM14 2H4a1 1 0 0 0-1 1h9.002a2 2 0 0 1 2 2v7A1 1 0 0 0 15 11V3a1 1 0 0 0-1-1zM2.002 4a1 1 0 0 0-1 1v8l2.646-2.354a.5.5 0 0 1 .63-.062l2.66 1.773 3.71-3.71a.5.5 0 0 1 .577-.094l1.777 1.947V5a1 1 0 0 0-1-1h-10z"/></svg>
-          Explore Art Gallery
-        </a>
-        <a href="#labels" class="btn btn-emerald">
-          <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/><path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/></svg>
-          Free Game Labels
-        </a>
+  <header class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1 class="hero-name">Santiago Salvador</h1>
+        <p class="hero-lead">Creator and arranger of art, music, words and programs.</p>
+        <div class="hero-buttons">
+          <a href="#gallery" class="btn btn-primary">See the art</a>
+          <a href="#labels" class="btn btn-outline">Get free game labels</a>
+        </div>
+        <ul class="text-links" aria-label="Find me elsewhere">
+          <li><a href="https://www.linkedin.com/in/santiagosalvador/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.mobygames.com/person/223924/santiago-salvador/" target="_blank" rel="noopener">MobyGames</a></li>
+          <li><a href="https://www.youtube.com/@spacechakra" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/spacechakra/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://spacechakra.itch.io" target="_blank" rel="noopener">itch.io</a></li>
+        </ul>
       </div>
-    </div>
-
-    <!-- Footer Bar: Social links pinned at the bottom, just like original backup -->
-    <div class="hero-footer-bar">
-      <ul class="hero-socials">
-        <li><a href="https://www.youtube.com/@spacechakra" target="_blank" rel="noopener" class="hero-social-link" title="YouTube @spacechakra">▶</a></li>
-        <li><a href="https://www.instagram.com/spacechakra/?hl=en" target="_blank" rel="noopener" class="hero-social-link" title="Instagram @spacechakra">📸</a></li>
-        <li><a href="https://twitter.com/oWellWtvrNvrmnd" target="_blank" rel="noopener" class="hero-social-link" title="Twitter @oWellWtvrNvrmnd">𝕏</a></li>
-        <li><a href="https://spacechakra.itch.io" target="_blank" rel="noopener" class="hero-social-link" title="itch.io">🎮</a></li>
-        <li><a href="https://github.com/SpaceChakra" target="_blank" rel="noopener" class="hero-social-link" title="GitHub SpaceChakra">🐙</a></li>
-        <li><a href="mailto:salvsantiago@gmail.com" class="hero-social-link" title="Email Santiago">✉</a></li>
-      </ul>
-      <a href="#intro" class="scroll-indicator" title="Scroll to Introduction">
-        <span>Explore</span>
-        <svg width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>
+      <a href="#gallery" class="hero-wall" aria-label="See the art">
+        <img src="assets/images/home/wild-style.webp" alt="Wild Style, a dense line drawing in red, green and orange" width="631" height="960" fetchpriority="high">
+        <img src="assets/images/home/calm-blue-ocean.webp" alt="Calm Blue Ocean, a heart setting over the sea" width="640" height="640">
+        <img src="assets/images/home/angel-vs-devil.webp" alt="Angel vs Devil, a four-way mirrored pattern" width="640" height="640">
       </a>
     </div>
   </header>
 
   <!-- ========================================================================
-       ARTIST STATEMENT & INTRODUCTION BANNER
+       DIRECTORY: every section of the page at a glance
        ======================================================================== -->
-  <section class="intro-section" id="intro">
+  <section class="directory" id="intro" aria-labelledby="directory-title">
     <div class="container">
-      <div class="intro-card">
-        <div class="intro-badge">
-          <span class="pulse-dot"></span> Available for Work & Commissions
-        </div>
-        <h2 class="intro-heading">Welcome to the Creative Archive of Santiago Salvador</h2>
-        <p class="intro-lead">
-          A decade of art, games, labels, and sound — browse the archive below. For my professional dev portfolio, visit <a href="https://spacechakra.com" target="_blank" rel="noopener" style="color:var(--accent-cyan);font-weight:600;text-decoration:underline;">SpaceChakra.com</a>.
-        </p>
-        <div class="intro-links">
-          <a href="https://spacechakra.com" target="_blank" rel="noopener" class="btn btn-cyan btn-sm">
-            SpaceChakra Game Studio ↗
-          </a>
-          <a href="#contact" class="btn btn-primary btn-sm">Discuss a Commission</a>
-        </div>
+      <h2 class="section-title" id="directory-title">What are you here for?</h2>
+      <div class="directory-grid">
+        <a class="directory-tile" href="#gallery"><img src="assets/images/home/dancing-dragon.webp" alt="" loading="lazy"><b>Art</b><span>Paintings, custom figures and game art</span></a>
+        <a class="directory-tile" href="#labels"><img src="assets/images/home/labels.webp" alt="" loading="lazy"><b>Game labels</b><span>1,306 free cartridge labels</span></a>
+        <a class="directory-tile" href="#games"><img src="assets/images/games/bombaz/cover.webp" alt="" loading="lazy"><b>Games</b><span>Five arcade games with free demos</span></a>
+        <a class="directory-tile" href="#music"><img src="assets/images/home/musynth.webp" alt="" loading="lazy"><b>Music</b><span>13 tracks, and the synth I built</span></a>
+        <a class="directory-tile" href="#prints"><img src="assets/images/home/calm-blue-ocean.webp" alt="" loading="lazy"><b>Prints</b><span>Signed, $35, made in my home studio</span></a>
+        <a class="directory-tile" href="#poetry"><em>we share the same light that shines down from heaven above</em><b>Poetry</b><span>Four poems</span></a>
       </div>
     </div>
   </section>
@@ -197,10 +170,9 @@
   <section class="section" id="gallery">
     <div class="container-wide">
       <div class="section-header">
-        <span class="section-tag">PORTFOLIO & CREATIONS</span>
-        <h2 class="section-title">Original <span>Art Archive</span></h2>
+        <h2 class="section-title">Art</h2>
         <p class="section-desc">
-          Begin with a small selection across illustration, custom figures, and game art. Explore the full original-art archive by category.
+          Start with a few favorites, or open a category to see everything.
         </p>
       </div>
 
@@ -226,7 +198,7 @@
       </div>
 
       <div class="pagination-wrap">
-        <button id="art-load-more" class="btn btn-outline">Load More Artworks</button>
+        <button id="art-load-more" class="btn btn-outline">Show more art</button>
       </div>
     </div>
   </section>
@@ -234,14 +206,13 @@
   <section class="section studio-prints" id="prints" aria-labelledby="prints-title">
     <div class="container-wide">
       <div class="section-header">
-        <span class="section-tag">FROM THE STUDIO</span>
-        <h2 class="section-title" id="prints-title">Bring the <span>Art Home</span></h2>
+        <h2 class="section-title" id="prints-title">Prints</h2>
         <p class="section-desc">Small-format prints of my original artwork, made in my home studio on 8.5 × 11-inch paper. Explore a few favorites below, or ask about a piece from the gallery.</p>
       </div>
       <div id="prints-grid" class="prints-grid"></div>
       <p class="prints-note">Signed, unframed prints on high-quality inkjet paper, made to order and dispatched within 5–7 business days. U.S. shipping is $7, plus $1 per additional print. International orders: ask for a shipping quote before purchasing. Artwork proportions are preserved with a white border.</p>
       <div class="prints-actions">
-        <a class="btn btn-primary" href="mailto:salvsantiago@gmail.com?subject=Studio%20print%20inquiry&amp;body=Artwork%20title%3A%0APreferred%20size%3A%0AQuantity%3A%0AShipping%20country%20and%20postal%20code%3A%0A">Ask About a Print</a>
+        <a class="btn btn-primary" href="mailto:salvsantiago@gmail.com?subject=Studio%20print%20inquiry&amp;body=Artwork%20title%3A%0APreferred%20size%3A%0AQuantity%3A%0AShipping%20country%20and%20postal%20code%3A%0A">Ask about a print</a>
       </div>
     </div>
   </section>
@@ -252,8 +223,7 @@
   <section class="section" id="labels" style="background: linear-gradient(180deg, #060709 0%, #0a0e14 100%);">
     <div class="container-wide">
       <div class="section-header">
-        <span class="section-tag emerald">RETRO GAMING RESTORATION</span>
-        <h2 class="section-title emerald-grad">Free Game <span>Cartridge Labels</span></h2>
+        <h2 class="section-title">Free game cartridge labels</h2>
         <p class="section-desc">
           Each of these cartridge labels is a remaster I rebuilt myself, across more than five years. All <strong>1,306</strong> are free. Browse by console and download any label.
         </p>
@@ -277,15 +247,10 @@
       </div>
 
       <!-- Printing & Restoration Guide Callout -->
-      <div class="print-guide-banner" style="margin: -25px 0 35px 0; padding: 14px 20px; background: rgba(16, 185, 129, 0.06); border: 1px dashed rgba(16, 185, 129, 0.35); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
+      <div class="print-guide-banner" style="margin: -25px 0 35px 0; padding: 14px 20px; background: rgba(245, 176, 65, 0.06); border: 1px dashed rgba(245, 176, 65, 0.35); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
         <div style="font-size: 0.92rem; color: var(--text-secondary); line-height: 1.5;">
-          <strong style="color: var(--accent-emerald);">🖨️ Printing Tip:</strong> For authentic retail quality, print at 100% scale (no "fit to printable area") on glossy vinyl adhesive sticker paper and seal with clear UV acrylic spray.
+          <strong style="color: var(--accent-emerald);">Printing tip:</strong> For authentic retail quality, print at 100% scale (no "fit to printable area") on glossy vinyl adhesive sticker paper and seal with clear UV acrylic spray.
         </div>
-        <span class="print-guide-tips">
-          <a href="https://ko-fi.com/spacechakra" target="_blank" rel="noopener">Ko-fi</a>
-          or
-          <a href="https://buymeacoffee.com/spacechakra" target="_blank" rel="noopener">Buy Me a Coffee</a>
-        </span>
       </div>
 
       <!-- Label Gallery Filters & Search -->
@@ -313,7 +278,7 @@
       </div>
 
       <div class="pagination-wrap">
-        <button id="label-load-more" class="btn btn-outline">Load More Labels</button>
+        <button id="label-load-more" class="btn btn-outline">Show more labels</button>
       </div>
     </div>
   </section>
@@ -321,30 +286,20 @@
   <!-- ========================================================================
        SECTION 3: SPACECHAKRA SHOWCASE PORTAL
        ======================================================================== -->
-  <section class="section" id="spacechakra">
+  <section class="section" id="games">
     <div class="container-wide">
-      <div class="spacechakra-banner">
-        <div class="spacechakra-header">
-          <div class="spacechakra-title-group">
-            <span class="section-tag cyan">INDIE GAME STUDIO & DEV PORTFOLIO</span>
-            <h2>SpaceChakra <span>Games & Lab</span></h2>
-            <p>Solo game development, sound design, and retro experiments by Santiago Salvador. Play free in your browser with zero downloads, or visit SpaceChakra for technical capabilities, dev logs, and professional opportunities.</p>
-          </div>
-          <div style="display:flex;gap:12px;flex-wrap:wrap;">
-            <a href="https://spacechakra.com" target="_blank" rel="noopener" class="btn btn-cyan">
-              Launch SpaceChakra.com ↗
-            </a>
-            <a href="https://spacechakra.com/#/about" target="_blank" rel="noopener" class="btn btn-outline">
-              View Dev Portfolio & Resume ↗
-            </a>
-            <a href="https://patreon.com/spacechakra" target="_blank" rel="noopener" class="btn btn-outline">
-              Source Code on Patreon
-            </a>
-          </div>
-        </div>
-
-        <div class="games-grid" id="games-grid"></div>
+      <div class="section-header">
+        <h2 class="section-title">Games</h2>
+        <p class="section-desc">I design, program and score arcade games at <a href="https://www.spacechakra.com/" target="_blank" rel="noopener">SpaceChakra</a>. Every one has a free demo that runs in your browser.</p>
       </div>
+
+      <div class="games-grid" id="games-grid"></div>
+
+      <div class="games-more">
+        <a href="https://www.spacechakra.com/" target="_blank" rel="noopener" class="btn btn-primary">Visit SpaceChakra</a>
+        <a href="https://patreon.com/spacechakra" target="_blank" rel="noopener" class="btn btn-outline">Get the source code on Patreon</a>
+      </div>
+      <p class="games-older" id="games-older"></p>
     </div>
   </section>
 
@@ -352,20 +307,18 @@
        SECTION 4: ORIGINAL MUSIC & SOUND LOUNGE
        ======================================================================== -->
   <section class="section" id="music" style="background: #080910;">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag purple">ORIGINAL AUDIO & COMPOSITION</span>
-        <h2 class="section-title">Original <span>Soundtracks</span></h2>
-        <p class="section-desc">
-          Listen to original video game soundtracks and soundscapes composed by Santiago Salvador for <em>Brain Bludgeoner</em>, <em>Theseus VS The Minotaur</em>, <em>SharkOn!</em>, and <em>Jump Jax!</em>.
-        </p>
+    <div class="container music-grid">
+      <div>
+        <h2 class="section-title">Music</h2>
+        <p class="section-desc">Pick a track. It keeps playing while you look around. Some are from games I worked on: <em>Brain Bludgeoner</em>, <em>Theseus VS The Minotaur</em>, <em>SharkOn!</em> and <em>Jump Jax!</em></p>
+        <div class="musynth-note">
+          <img src="assets/images/home/musynth.webp" alt="MUSYNTH's four tracks: bass, chords, drums and brass" loading="lazy">
+          <h3>I built the synth, too</h3>
+          <p>MUSYNTH is a four-track FM synth and sequencer that runs in your browser. I wrote the whole Boxer's Heart soundtrack in it.</p>
+          <a href="https://spacechakra.itch.io/musynthe-esis" target="_blank" rel="noopener" class="btn btn-outline">Make a track in MUSYNTH</a>
+        </div>
       </div>
-
-      <div style="text-align:center;margin-top:20px;">
-        <button id="player-list-toggle-section" class="btn btn-outline" onclick="document.getElementById('playlist-drawer').classList.toggle('open')">
-          🎵 Open Game Soundtracks Playlist
-        </button>
-      </div>
+      <ol class="track-list" id="track-list" aria-label="Tracks"></ol>
     </div>
   </section>
 
@@ -375,10 +328,9 @@
   <section class="section" id="poetry">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">WORDS & POETRY</span>
-        <h2 class="section-title">Original <span>Writings</span></h2>
+        <h2 class="section-title">Poetry</h2>
         <p class="section-desc">
-          Reflections and poetry preserved from Santiago Salvador's original notepad writings. Select a poem below to read:
+          From my old notepads.
         </p>
       </div>
 
@@ -412,17 +364,14 @@
     <div class="container">
       <div class="about-grid">
         <div class="about-text">
-          <span class="section-tag">THE ARTIST</span>
-          <h3>Santiago Salvador</h3>
-          <p>
-            I am a creator and arranger of art, music, words, and programs. Based in California, I have spent decades exploring visual art, custom toy and figure customization (including award-winning Masters of the Universe pieces), independent video game development, and audio design.
-          </p>
-          <p>
-            Whether hand-restoring classic cartridge labels so vintage games stay alive for future generations, composing chiptunes and acoustic scores, or building interactive web experiences for SpaceChakra, I believe in making things with heart and sharing them with the community.
-          </p>
-          <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:24px;">
-            <a href="#contact" class="btn btn-primary">Discuss a Commission</a>
-            <a href="https://www.youtube.com/@spacechakra" target="_blank" rel="noopener" class="btn btn-outline">YouTube Channel</a>
+          <h2 class="section-title">About me</h2>
+          <p>I'm based in South Bay, California. I draw, customize toys (including award-winning Masters of the Universe figures), rebuild cartridge labels so old games stay alive, write music and make arcade games.</p>
+          <p>In 2005 I started at Activision on the night shift, testing Call of Duty 2 on Xbox 360. I became a QA floor lead, then a senior tester in the Technical Requirements Group. MobyGames lists 58 games I worked on there.</p>
+          <p>Later I co-founded WiNF Studios, where I led interface and art design on more than 30 mobile games. Now I make my own at SpaceChakra.</p>
+          <div class="hero-buttons">
+            <a href="https://www.linkedin.com/in/santiagosalvador/" target="_blank" rel="noopener" class="btn btn-primary">LinkedIn</a>
+            <a href="https://www.mobygames.com/person/223924/santiago-salvador/" target="_blank" rel="noopener" class="btn btn-outline">58 credits on MobyGames</a>
+            <a href="https://www.spacechakra.com/about/" target="_blank" rel="noopener" class="btn btn-outline">Game career in detail</a>
           </div>
         </div>
 
@@ -431,7 +380,7 @@
             <iframe src="https://www.youtube-nocookie.com/embed/TwFi0P3Tyr0" title="Santiago Salvador Art & Guitar Showcase" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
           </div>
           <p style="font-size:0.85rem;color:var(--text-muted);text-align:center;margin-top:12px;">
-            Art showcase set to original acoustic guitar composition by Santiago Salvador
+            My art, set to a guitar piece I wrote
           </p>
         </div>
       </div>
@@ -444,14 +393,11 @@
   <section class="contact-section" id="contact">
     <div class="container">
       <div class="contact-card">
-        <span class="section-tag">COMMISSIONS & CONTACT</span>
-        <h2 class="contact-title">Let's Make <span>Something Together</span></h2>
-        <p class="contact-lead">
-          I welcome inquiries about original artwork, custom figures, game art, music and sound, and retro game label restoration or custom design. Tell me what you have in mind, your timeline, and any reference images. I also welcome game development roles and technical collaborations.
-        </p>
+        <h2 class="contact-title">Let's make something together</h2>
+        <p class="contact-lead">Write to me about original art, custom figures, game art, music, or a label you need restored. Tell me what you have in mind, your timeline and any reference images. I'm also open to game development roles.</p>
         <div class="commission-form-prompt">
           <p id="commission-form-status">Email a short brief: the kind of work, what you need, your timeline, and any references. I reply by email.</p>
-          <a id="commission-form-link" class="btn btn-primary" href="#" target="_blank" rel="noopener" hidden>Send a Commission Brief ↗</a>
+          <a id="commission-form-link" class="btn btn-primary" href="#" target="_blank" rel="noopener" hidden>Send a commission brief</a>
         </div>
         <div class="contact-methods">
           <a href="mailto:salvsantiago@gmail.com?subject=Commission%20inquiry&amp;body=Name%3A%0AProject%20type%3A%0AWhat%20you%20need%3A%0ATimeline%3A%0AReference%20links%3A%0A" class="contact-email-btn">
@@ -461,24 +407,14 @@
         </div>
 
         <div class="contact-social-grid">
-          <a href="https://spacechakra.com" target="_blank" rel="noopener" class="contact-social-chip">
-            🎮 SpaceChakra Studio
-          </a>
-          <a href="https://spacechakra.itch.io" target="_blank" rel="noopener" class="contact-social-chip">
-            🕹️ itch.io Arcade
-          </a>
-          <a href="https://github.com/SpaceChakra" target="_blank" rel="noopener" class="contact-social-chip">
-            🐙 GitHub @SpaceChakra
-          </a>
-          <a href="https://www.youtube.com/@spacechakra" target="_blank" rel="noopener" class="contact-social-chip">
-            ▶ YouTube @spacechakra
-          </a>
-          <a href="https://twitter.com/oWellWtvrNvrmnd" target="_blank" rel="noopener" class="contact-social-chip">
-            𝕏 Twitter / X
-          </a>
-          <a href="https://www.instagram.com/spacechakra/?hl=en" target="_blank" rel="noopener" class="contact-social-chip">
-            📸 Instagram
-          </a>
+          <a href="https://www.linkedin.com/in/santiagosalvador/" target="_blank" rel="noopener" class="contact-social-chip">LinkedIn</a>
+          <a href="https://www.mobygames.com/person/223924/santiago-salvador/" target="_blank" rel="noopener" class="contact-social-chip">MobyGames</a>
+          <a href="https://www.spacechakra.com/" target="_blank" rel="noopener" class="contact-social-chip">SpaceChakra</a>
+          <a href="https://spacechakra.itch.io" target="_blank" rel="noopener" class="contact-social-chip">itch.io</a>
+          <a href="https://github.com/SpaceChakra" target="_blank" rel="noopener" class="contact-social-chip">GitHub</a>
+          <a href="https://www.youtube.com/@spacechakra" target="_blank" rel="noopener" class="contact-social-chip">YouTube</a>
+          <a href="https://www.instagram.com/spacechakra/" target="_blank" rel="noopener" class="contact-social-chip">Instagram</a>
+          <a href="https://twitter.com/oWellWtvrNvrmnd" target="_blank" rel="noopener" class="contact-social-chip">X</a>
         </div>
       </div>
     </div>
@@ -490,19 +426,44 @@
        ======================================================================== -->
   <footer class="footer">
     <div class="container">
-      <a href="#hero" class="footer-logo">Santiago Salvador</a>
-      <ul class="footer-socials">
-        <li><a href="https://www.youtube.com/@spacechakra" target="_blank" rel="noopener" class="hero-social-link">▶</a></li>
-        <li><a href="https://patreon.com/spacechakra" target="_blank" rel="noopener" class="hero-social-link" aria-label="Support SpaceChakra game development and source code on Patreon">P</a></li>
-        <li><a href="https://www.instagram.com/spacechakra/?hl=en" target="_blank" rel="noopener" class="hero-social-link">📸</a></li>
-        <li><a href="https://twitter.com/oWellWtvrNvrmnd" target="_blank" rel="noopener" class="hero-social-link">𝕏</a></li>
-        <li><a href="https://spacechakra.itch.io" target="_blank" rel="noopener" class="hero-social-link">🎮</a></li>
-        <li><a href="https://github.com/SpaceChakra" target="_blank" rel="noopener" class="hero-social-link">🐙</a></li>
-        <li><a href="mailto:salvsantiago@gmail.com" class="hero-social-link">✉</a></li>
-      </ul>
-      <p class="footer-copy">
-        &copy; 2026 Santiago Salvador. All rights reserved. • Built with pure modern web standards.
-      </p>
+      <div class="footer-grid">
+        <a href="#hero" class="footer-logo">Santiago Salvador</a>
+        <div>
+          <h3>On this page</h3>
+          <ul>
+            <li><a href="#gallery">Art</a></li>
+            <li><a href="#prints">Prints</a></li>
+            <li><a href="#labels">Game labels</a></li>
+            <li><a href="#games">Games</a></li>
+            <li><a href="#music">Music</a></li>
+            <li><a href="#poetry">Poetry</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Find me</h3>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/santiagosalvador/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://www.mobygames.com/person/223924/santiago-salvador/" target="_blank" rel="noopener">MobyGames</a></li>
+            <li><a href="https://www.youtube.com/@spacechakra" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://www.instagram.com/spacechakra/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://twitter.com/oWellWtvrNvrmnd" target="_blank" rel="noopener">X</a></li>
+            <li><a href="https://github.com/SpaceChakra" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Games and support</h3>
+          <ul>
+            <li><a href="https://www.spacechakra.com/" target="_blank" rel="noopener">SpaceChakra</a></li>
+            <li><a href="https://spacechakra.itch.io" target="_blank" rel="noopener">itch.io</a></li>
+            <li><a href="https://patreon.com/spacechakra" target="_blank" rel="noopener">Patreon</a></li>
+            <li><a href="https://ko-fi.com/spacechakra" target="_blank" rel="noopener">Ko-fi</a></li>
+            <li><a href="https://buymeacoffee.com/spacechakra" target="_blank" rel="noopener">Buy Me a Coffee</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-copy">&copy; 2026 Santiago Salvador</p>
     </div>
   </footer>
 
@@ -547,7 +508,7 @@
   <!-- Playlist Drawer -->
   <div class="playlist-drawer" id="playlist-drawer">
     <div class="playlist-header">
-      <h4>🎵 Original Soundtrack Playlist (13)</h4>
+      <h4>All 13 tracks</h4>
       <button class="player-btn" onclick="document.getElementById('playlist-drawer').classList.remove('open')">✕</button>
     </div>
     <div class="playlist-search">
@@ -599,6 +560,6 @@
   <script src="assets/js/labels.js"></script>
   <script src="assets/js/player.js"></script>
   <script src="assets/js/commission.js?v=20260926-published"></script>
-  <script src="assets/js/app.js?v=20260926-archive"></script>
+  <script src="assets/js/app.js?v=20261223"></script>
 </body>
 </html>
