@@ -85,11 +85,11 @@
       </a>
 
       <ul class="nav-links">
+        <li><a href="#games" class="nav-link">Games</a></li>
         <li><a href="#gallery" class="nav-link">Art</a></li>
         <li><a href="figures.html" class="nav-link">Figures</a></li>
         <li><a href="#prints" class="nav-link">Prints</a></li>
         <li><a href="#labels" class="nav-link">Game labels</a></li>
-        <li><a href="#games" class="nav-link">Games</a></li>
         <li><a href="#music" class="nav-link">Music</a></li>
         <li><a href="#poetry" class="nav-link">Poetry</a></li>
         <li><a href="#about" class="nav-link">About</a></li>
@@ -108,11 +108,11 @@
     <!-- Mobile Navigation Drawer -->
     <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
       <ul class="mobile-nav-links">
+        <li><a href="#games" class="mobile-nav-link">Games</a></li>
         <li><a href="#gallery" class="mobile-nav-link">Art</a></li>
         <li><a href="figures.html" class="mobile-nav-link">Figures</a></li>
         <li><a href="#prints" class="mobile-nav-link">Prints</a></li>
         <li><a href="#labels" class="mobile-nav-link">Game labels</a></li>
-        <li><a href="#games" class="mobile-nav-link">Games</a></li>
         <li><a href="#music" class="mobile-nav-link">Music</a></li>
         <li><a href="#poetry" class="mobile-nav-link">Poetry</a></li>
         <li><a href="#about" class="mobile-nav-link">About</a></li>
@@ -130,8 +130,8 @@
         <h1 class="hero-name">Santiago Salvador</h1>
         <p class="hero-lead">Creator and arranger of art, music, words and programs.</p>
         <div class="hero-buttons">
-          <a href="#gallery" class="btn btn-primary">See the art</a>
-          <a href="#labels" class="btn btn-outline">Get free game labels</a>
+          <a href="#games" class="btn btn-primary">Play my games</a>
+          <a href="#gallery" class="btn btn-outline">See the art</a>
         </div>
         <ul class="text-links" aria-label="Find me elsewhere">
           <li><a href="https://www.linkedin.com/in/santiagosalvador/" target="_blank" rel="noopener">LinkedIn</a></li>
@@ -141,11 +141,11 @@
           <li><a href="https://spacechakra.itch.io" target="_blank" rel="noopener">itch.io</a></li>
         </ul>
       </div>
-      <a href="#gallery" class="hero-wall" aria-label="See the art">
-        <img src="assets/images/home/wild-style.webp" alt="Wild Style, a dense line drawing in red, green and orange" width="631" height="960" fetchpriority="high">
-        <img src="assets/images/home/calm-blue-ocean.webp" alt="Calm Blue Ocean, a heart setting over the sea" width="640" height="640">
-        <img src="assets/images/home/angel-vs-devil.webp" alt="Angel vs Devil, a four-way mirrored pattern" width="640" height="640">
-      </a>
+      <div class="hero-wall">
+        <a href="#gallery" aria-label="See the art"><img src="assets/images/home/wild-style.webp" alt="Wild Style, a dense line drawing in red, green and orange" width="631" height="960" fetchpriority="high"></a>
+        <a href="#games" aria-label="Play my games"><img src="assets/images/home/boxers-heart.webp" alt="A knockdown in Boxer's Heart, my arcade boxing game" width="640" height="640"></a>
+        <a href="#gallery" aria-label="See the art"><img src="assets/images/home/angel-vs-devil.webp" alt="Angel vs Devil, a four-way mirrored pattern" width="640" height="640"></a>
+      </div>
     </div>
   </header>
 
@@ -156,10 +156,10 @@
     <div class="container">
       <h2 class="section-title" id="directory-title">What are you here for?</h2>
       <div class="directory-grid">
+        <a class="directory-tile" href="#games"><img src="assets/images/games/bombaz/cover.webp" alt="" loading="lazy"><b>Games</b><span>Five arcade games with free demos</span></a>
         <a class="directory-tile" href="#gallery"><img src="assets/images/home/dancing-dragon.webp" alt="" loading="lazy"><b>Art</b><span>Paintings, illustration and game art</span></a>
         <a class="directory-tile" href="figures.html"><img src="assets/images/figures/king-koopa-2.webp" alt="" loading="lazy"><b>Figures</b><span>49 custom figures, and my collection</span></a>
         <a class="directory-tile" href="#labels"><img src="assets/images/home/labels.webp" alt="" loading="lazy"><b>Game labels</b><span>1,306 free cartridge labels</span></a>
-        <a class="directory-tile" href="#games"><img src="assets/images/games/bombaz/cover.webp" alt="" loading="lazy"><b>Games</b><span>Five arcade games with free demos</span></a>
         <a class="directory-tile" href="#music"><img src="assets/images/home/musynth.webp" alt="" loading="lazy"><b>Music</b><span>13 tracks, and the synth I built</span></a>
         <a class="directory-tile" href="#prints"><img src="assets/images/home/calm-blue-ocean.webp" alt="" loading="lazy"><b>Prints</b><span>Signed, $35, made in my home studio</span></a>
         <a class="directory-tile" href="#poetry"><em>we share the same light that shines down from heaven above</em><b>Poetry</b><span>Four poems</span></a>
@@ -169,7 +169,27 @@
   </section>
 
   <!-- ========================================================================
-       SECTION 1: ORIGINAL ART ARCHIVE
+       SPACECHAKRA SHOWCASE PORTAL
+       ======================================================================== -->
+  <section class="section" id="games">
+    <div class="container-wide">
+      <div class="section-header">
+        <h2 class="section-title">Games</h2>
+        <p class="section-desc">I design, program and score arcade games at <a href="https://www.spacechakra.com/" target="_blank" rel="noopener">SpaceChakra</a>. Every one has a free demo that runs in your browser.</p>
+      </div>
+
+      <div class="games-grid" id="games-grid"></div>
+
+      <div class="games-more">
+        <a href="https://www.spacechakra.com/" target="_blank" rel="noopener" class="btn btn-primary">Visit SpaceChakra</a>
+        <a href="https://patreon.com/spacechakra" target="_blank" rel="noopener" class="btn btn-outline">Get the source code on Patreon</a>
+      </div>
+      <p class="games-older" id="games-older"></p>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       ORIGINAL ART ARCHIVE
        ======================================================================== -->
   <section class="section" id="gallery">
     <div class="container-wide">
@@ -222,7 +242,7 @@
   </section>
 
   <!-- ========================================================================
-       SECTION 2: FREE RETRO GAME LABELS HUB
+       FREE RETRO GAME LABELS HUB
        ======================================================================== -->
   <section class="section" id="labels" style="background: linear-gradient(180deg, #060709 0%, #0a0e14 100%);">
     <div class="container-wide">
@@ -288,27 +308,7 @@
   </section>
 
   <!-- ========================================================================
-       SECTION 3: SPACECHAKRA SHOWCASE PORTAL
-       ======================================================================== -->
-  <section class="section" id="games">
-    <div class="container-wide">
-      <div class="section-header">
-        <h2 class="section-title">Games</h2>
-        <p class="section-desc">I design, program and score arcade games at <a href="https://www.spacechakra.com/" target="_blank" rel="noopener">SpaceChakra</a>. Every one has a free demo that runs in your browser.</p>
-      </div>
-
-      <div class="games-grid" id="games-grid"></div>
-
-      <div class="games-more">
-        <a href="https://www.spacechakra.com/" target="_blank" rel="noopener" class="btn btn-primary">Visit SpaceChakra</a>
-        <a href="https://patreon.com/spacechakra" target="_blank" rel="noopener" class="btn btn-outline">Get the source code on Patreon</a>
-      </div>
-      <p class="games-older" id="games-older"></p>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       SECTION 4: ORIGINAL MUSIC & SOUND LOUNGE
+       ORIGINAL MUSIC & SOUND LOUNGE
        ======================================================================== -->
   <section class="section" id="music" style="background: #080910;">
     <div class="container music-grid">
@@ -327,7 +327,7 @@
   </section>
 
   <!-- ========================================================================
-       SECTION 5: WORDS & POETRY
+       WORDS & POETRY
        ======================================================================== -->
   <section class="section" id="poetry">
     <div class="container">
@@ -362,7 +362,7 @@
   </section>
 
   <!-- ========================================================================
-       SECTION 6: ABOUT SANTIAGO SALVADOR
+       ABOUT SANTIAGO SALVADOR
        ======================================================================== -->
   <section class="section" id="about" style="background: #050608;">
     <div class="container">
@@ -392,7 +392,7 @@
   </section>
 
   <!-- ========================================================================
-       SECTION 7: CONTACT & HIRE ME
+       CONTACT & HIRE ME
        ======================================================================== -->
   <section class="contact-section" id="contact">
     <div class="container">

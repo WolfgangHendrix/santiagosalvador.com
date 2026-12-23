@@ -41,8 +41,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent-gold); o
 /* One 2:3 drawing beside two squares: 4fr/3fr makes both columns end level. */
 .hero-wall { display: grid; grid-template-columns: 4fr 3fr; gap: 12px; max-width: 580px; margin-left: auto; }
 .hero-wall img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.hero-wall img:first-child { grid-row: span 2; }
-.hero-wall img:not(:first-child) { aspect-ratio: 1; }
+.hero-wall a:first-child { grid-row: span 2; }
+.hero-wall a:not(:first-child) { aspect-ratio: 1; }
 
 /* —— Directory —— */
 
