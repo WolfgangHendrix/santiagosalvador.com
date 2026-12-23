@@ -23,7 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
     link.textContent = 'Ask About This Print';
     link.setAttribute('aria-label', `Ask about a print of ${art.title}`);
     const body = `Artwork: ${art.title}\nPreferred size:\nQuantity:\nShipping country and postal code:\n`;
-    link.href = `mailto:salvsantiago@gmail.com?subject=${encodeURIComponent('Print inquiry: ' + art.title)}&body=${encodeURIComponent(body)}`;
+    link.href = `mailto:info@spacechakra.com?subject=${encodeURIComponent('Print inquiry: ' + art.title)}&body=${encodeURIComponent(body)}`;
     // A support-page URL must never be presented as a product checkout.
     try {
       const checkout = new URL(product.checkoutUrl);
